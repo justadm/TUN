@@ -98,7 +98,7 @@ updates = {
     "MONITORING_ALERT_TG_BOT_TOKEN": sys.argv[2].strip() or current.get("MONITORING_ALERT_TG_BOT_TOKEN", ""),
     "MONITORING_ALERT_TG_CHAT_ID": current.get("MONITORING_ALERT_TG_CHAT_ID", "") or sys.argv[3].strip(),
     "MONITORING_ALERT_MAX_TOKEN": sys.argv[4].strip() or current.get("MONITORING_ALERT_MAX_TOKEN", ""),
-    "MONITORING_ALERT_MAX_BASE_URL": sys.argv[5].strip() or current.get("MONITORING_ALERT_MAX_BASE_URL", "https://platform-api.max.ru"),
+    "MONITORING_ALERT_MAX_BASE_URL": sys.argv[5].strip() or current.get("MONITORING_ALERT_MAX_BASE_URL", "https://platform-api2.max.ru"),
     "MONITORING_ALERT_MAX_CHAT_ID": sys.argv[6].strip() or current.get("MONITORING_ALERT_MAX_CHAT_ID", ""),
 }
 seen = set()
