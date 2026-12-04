@@ -1,14 +1,12 @@
 services:
   postgres:
-    image: postgres:16
+    image: postgres:16.16-trixie@sha256:e8a7960781a4aeb21928aa4565124f0e469bd27e0bcc4321d8b9102145312f84
     container_name: tun-monitoring-postgres
     restart: unless-stopped
     environment:
       POSTGRES_DB: ${MONITORING_PG_DB:-monitoring}
       POSTGRES_USER: ${MONITORING_PG_USER:-monitoring}
-      POSTGRES_PASSWORD: ${MONITORING_PG_PASSWORD:-monitoring}
-    ports:
-      - "15433:5432"
+      POSTGRES_PASSWORD: ${MONITORING_PG_PASSWORD:?Set a unique PostgreSQL password}
     volumes:
       - monitoring_pg_data:/var/lib/postgresql/data
       - ./db:/docker-entrypoint-initdb.d:ro
